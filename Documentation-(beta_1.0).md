@@ -136,15 +136,21 @@ Edit the basic information of the logged user.
 
 ***
 
-    > public fun editCredentials(mail: String, pass: String)
+    > fun editCredentials(mail: String, pass: String)
 
 Edit logged user credentials.
 
 ***
 
-    > public fun editPlaylistInfo(name: String = "", description: String = "")
+    > fun editPlaylistInfo(name: String = "", description: String = "")
 
 Edit the basic information of a playlist that logged user owns.
+
+***
+
+    > fun getUser(): User
+
+Return the logged user (as User)
 
 ## Session
 

@@ -1,5 +1,3 @@
-# Documentation (beta_1.0)
-
 ## Facade
 
     > fun login(mail: String, pass: String): Boolean
